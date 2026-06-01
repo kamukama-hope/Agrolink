@@ -1,0 +1,7 @@
+node_modules/
+trash/
+.vite/
+.env
+.env.*
+*.log
+.DS_Store
